@@ -12,4 +12,4 @@ AutoInsight ML turns any raw CSV dataset into statistical diagnostics, cross-val
 - **Backend:** Python, FastAPI, Pandas, NumPy, SciPy, Scikit-Learn
 - **Frontend:** HTML5, CSS3, Vanilla JavaScript, Chart.js
 - **Deployment:** Render (API) + GitHub Pages (Frontend)
--
+-n## Verified API Flow'n- GET /api/sample'n- POST /api/load-sample/{name}'n- POST /api/train'n- POST /api/predict'n
