@@ -1,6 +1,8 @@
 // Replace the Render URL below with your deployed Render service URL once deployed
 const API_BASE =
-  window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1"
+  window.location.hostname === "localhost" ||
+  window.location.hostname === "127.0.0.1" ||
+  window.location.hostname === ""
     ? "http://127.0.0.1:8000"
     : "https://autoinsight-ml-api.onrender.com";
 
