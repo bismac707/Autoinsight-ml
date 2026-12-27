@@ -1,4 +1,4 @@
-# 📊 AutoInsight ML — Automated EDA & Explainable Predictive Engine https://github.com/bismac707/Autoinsight-ml.git
+# 📊 AutoInsight ML — Automated EDA & Explainable Predictive Engine https://bismac707.github.io/Autoinsight-ml/
 AutoInsight ML turns any raw CSV dataset into statistical diagnostics, cross-validated Random Forest models, plain-English executive insights, and live "What-If" predictions in seconds.
 
 ## ✨ Core Capabilities
